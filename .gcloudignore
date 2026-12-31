@@ -1,0 +1,10 @@
+# Keep node_modules/ and .next/ for Starter Tier --no-build Cloud Run deploys
+.git/
+.gitignore
+.env*
+data/
+*.log
+*.tsbuildinfo
+.DS_Store
+docs/
+README.md

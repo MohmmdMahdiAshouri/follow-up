@@ -1,0 +1,214 @@
+/* ==========================================================================
+   ClinicFlow Centralized Theme Configuration
+   SINGLE SOURCE OF TRUTH for all brand, semantic, surface, chart & platform
+   colors across Light and Dark modes.
+
+   Modify tokens here to re-theme the entire application.
+   Format: OKLCH CSS Custom Properties (high perceptual uniformity & contrast).
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Brand Primitives (Petrol-Teal Clinical Identity) --- */
+  --brand-50: oklch(0.972 0.015 202);
+  --brand-100: oklch(0.935 0.032 202);
+  --brand-200: oklch(0.865 0.055 202);
+  --brand-500: oklch(0.555 0.095 204);
+  --brand-600: oklch(0.478 0.088 205);
+  --brand-700: oklch(0.405 0.075 206);
+  --brand-900: oklch(0.245 0.045 212);
+
+  /* --- Surfaces & Text --- */
+  --background: oklch(0.974 0.005 215);
+  --foreground: oklch(0.228 0.026 218);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.228 0.026 218);
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.228 0.026 218);
+
+  --surface-elevated: oklch(0.992 0.002 215);
+  --surface-sunken: oklch(0.948 0.008 215);
+
+  /* --- Primary / Secondary / Muted / Accent --- */
+  --primary: var(--brand-600);
+  --primary-foreground: oklch(0.99 0.004 205);
+
+  --secondary: oklch(0.938 0.011 215);
+  --secondary-foreground: oklch(0.26 0.028 218);
+
+  --muted: oklch(0.942 0.009 215);
+  --muted-foreground: oklch(0.475 0.022 218);
+
+  --accent: oklch(0.935 0.022 202);
+  --accent-foreground: oklch(0.265 0.048 208);
+
+  /* --- Semantic Status Tokens --- */
+  --success: oklch(0.505 0.132 156);
+  --success-foreground: oklch(0.99 0.005 156);
+  --success-subtle: oklch(0.948 0.032 156);
+  --success-subtle-foreground: oklch(0.35 0.098 156);
+
+  --warning: oklch(0.555 0.138 62);
+  --warning-foreground: oklch(0.99 0.005 70);
+  --warning-subtle: oklch(0.955 0.042 78);
+  --warning-subtle-foreground: oklch(0.40 0.105 56);
+
+  --destructive: oklch(0.51 0.195 16);
+  --destructive-foreground: oklch(0.99 0.004 16);
+  --destructive-subtle: oklch(0.952 0.032 16);
+  --destructive-subtle-foreground: oklch(0.39 0.155 16);
+
+  --info: oklch(0.495 0.125 238);
+  --info-foreground: oklch(0.99 0.004 238);
+  --info-subtle: oklch(0.948 0.028 238);
+  --info-subtle-foreground: oklch(0.355 0.095 238);
+
+  /* --- Borders, Inputs, Focus Ring --- */
+  --border: oklch(0.882 0.011 215);
+  --border-strong: oklch(0.795 0.016 215);
+  --input: oklch(0.865 0.012 215);
+  --ring: oklch(0.478 0.088 205);
+
+  /* --- Clinic Sidebar --- */
+  --sidebar: oklch(0.955 0.008 214);
+  --sidebar-foreground: oklch(0.255 0.025 218);
+  --sidebar-primary: var(--brand-600);
+  --sidebar-primary-foreground: oklch(0.99 0.004 205);
+  --sidebar-accent: oklch(0.918 0.018 204);
+  --sidebar-accent-foreground: oklch(0.24 0.042 208);
+  --sidebar-border: oklch(0.878 0.012 215);
+  --sidebar-ring: var(--brand-600);
+
+  /* --- Super Admin Platform Shell (Distinct Graphite-Indigo Identity) --- */
+  --platform-sidebar: oklch(0.205 0.024 265);
+  --platform-sidebar-foreground: oklch(0.915 0.012 265);
+  --platform-sidebar-muted: oklch(0.68 0.02 265);
+  --platform-sidebar-accent: oklch(0.285 0.036 265);
+  --platform-sidebar-border: oklch(0.30 0.026 265);
+  --platform-accent: oklch(0.515 0.145 268);
+  --platform-accent-foreground: oklch(0.99 0.004 268);
+  --platform-surface: oklch(0.972 0.006 265);
+
+  /* --- Charts (Accessible Multi-Hue Palette) --- */
+  --chart-1: oklch(0.495 0.095 204); /* Petrol Teal */
+  --chart-2: oklch(0.545 0.132 156); /* Botanical Sage */
+  --chart-3: oklch(0.635 0.142 66);  /* Warm Ochre */
+  --chart-4: oklch(0.525 0.145 268); /* Slate Indigo */
+  --chart-5: oklch(0.545 0.185 18);  /* Signal Rose */
+
+  /* --- Overlay & Skeleton --- */
+  --scrim: oklch(0.16 0.02 218 / 0.45);
+  --skeleton-base: oklch(0.908 0.009 215);
+  --skeleton-highlight: oklch(0.955 0.006 215);
+
+  /* --- Radii --- */
+  --radius: 0.625rem;
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* --- Brand Primitives (Dark Adapted) --- */
+  --brand-50: oklch(0.235 0.032 205);
+  --brand-100: oklch(0.285 0.044 205);
+  --brand-200: oklch(0.39 0.068 204);
+  --brand-500: oklch(0.70 0.115 200);
+  --brand-600: oklch(0.745 0.112 200);
+  --brand-700: oklch(0.805 0.096 198);
+  --brand-900: oklch(0.92 0.035 200);
+
+  /* --- Surfaces & Text --- */
+  --background: oklch(0.165 0.015 218);
+  --foreground: oklch(0.935 0.009 215);
+
+  --card: oklch(0.205 0.017 218);
+  --card-foreground: oklch(0.935 0.009 215);
+
+  --popover: oklch(0.22 0.018 218);
+  --popover-foreground: oklch(0.935 0.009 215);
+
+  --surface-elevated: oklch(0.24 0.018 218);
+  --surface-sunken: oklch(0.145 0.014 218);
+
+  /* --- Primary / Secondary / Muted / Accent --- */
+  --primary: oklch(0.73 0.11 200);
+  --primary-foreground: oklch(0.16 0.03 210);
+
+  --secondary: oklch(0.26 0.018 218);
+  --secondary-foreground: oklch(0.92 0.01 215);
+
+  --muted: oklch(0.248 0.016 218);
+  --muted-foreground: oklch(0.695 0.018 215);
+
+  --accent: oklch(0.268 0.032 206);
+  --accent-foreground: oklch(0.91 0.025 200);
+
+  /* --- Semantic Status Tokens --- */
+  --success: oklch(0.72 0.145 156);
+  --success-foreground: oklch(0.16 0.035 156);
+  --success-subtle: oklch(0.245 0.048 156);
+  --success-subtle-foreground: oklch(0.84 0.11 156);
+
+  --warning: oklch(0.78 0.148 74);
+  --warning-foreground: oklch(0.18 0.04 68);
+  --warning-subtle: oklch(0.265 0.052 68);
+  --warning-subtle-foreground: oklch(0.865 0.115 76);
+
+  --destructive: oklch(0.68 0.185 18);
+  --destructive-foreground: oklch(0.16 0.03 18);
+  --destructive-subtle: oklch(0.26 0.062 18);
+  --destructive-subtle-foreground: oklch(0.84 0.125 18);
+
+  --info: oklch(0.72 0.125 235);
+  --info-foreground: oklch(0.16 0.03 235);
+  --info-subtle: oklch(0.25 0.048 235);
+  --info-subtle-foreground: oklch(0.84 0.095 235);
+
+  /* --- Borders, Inputs, Focus Ring --- */
+  --border: oklch(0.305 0.018 218);
+  --border-strong: oklch(0.395 0.022 218);
+  --input: oklch(0.315 0.019 218);
+  --ring: oklch(0.73 0.11 200);
+
+  /* --- Clinic Sidebar --- */
+  --sidebar: oklch(0.145 0.014 218);
+  --sidebar-foreground: oklch(0.90 0.012 215);
+  --sidebar-primary: oklch(0.73 0.11 200);
+  --sidebar-primary-foreground: oklch(0.16 0.03 210);
+  --sidebar-accent: oklch(0.228 0.024 210);
+  --sidebar-accent-foreground: oklch(0.94 0.012 205);
+  --sidebar-border: oklch(0.265 0.018 218);
+  --sidebar-ring: oklch(0.73 0.11 200);
+
+  /* --- Super Admin Platform Shell --- */
+  --platform-sidebar: oklch(0.135 0.02 268);
+  --platform-sidebar-foreground: oklch(0.92 0.012 265);
+  --platform-sidebar-muted: oklch(0.68 0.022 265);
+  --platform-sidebar-accent: oklch(0.24 0.036 268);
+  --platform-sidebar-border: oklch(0.265 0.028 268);
+  --platform-accent: oklch(0.70 0.145 270);
+  --platform-accent-foreground: oklch(0.14 0.03 270);
+  --platform-surface: oklch(0.16 0.018 268);
+
+  /* --- Charts --- */
+  --chart-1: oklch(0.72 0.115 200);
+  --chart-2: oklch(0.73 0.145 156);
+  --chart-3: oklch(0.785 0.145 76);
+  --chart-4: oklch(0.71 0.138 268);
+  --chart-5: oklch(0.69 0.175 18);
+
+  /* --- Overlay & Skeleton --- */
+  --scrim: oklch(0.05 0.01 218 / 0.68);
+  --skeleton-base: oklch(0.265 0.016 218);
+  --skeleton-highlight: oklch(0.325 0.018 218);
+}
+
+/* Honor system preference gracefully when no explicit class override yet */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light):has(> head > meta[name="color-scheme"][content="light dark"]) {
+    color-scheme: dark;
+  }
+}
