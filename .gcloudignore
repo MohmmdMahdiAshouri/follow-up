@@ -2,7 +2,7 @@
 .git/
 .gitignore
 .env*
-data/
+/data/
 *.log
 *.tsbuildinfo
 .DS_Store
